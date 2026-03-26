@@ -1,0 +1,32 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-color: rgb(124, 124, 211);
+    display:flex;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+}
+.form{
+    background-color: white;
+    height:350px;
+    width:300px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.form input{
+    padding:10px;
+    border-radius: 10px;
+}
+.btn{
+    padding:10px;
+    border-radius: 10px;
+    background-color: rgb(197, 126, 197);
+    border:none
+}
